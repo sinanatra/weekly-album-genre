@@ -1,183 +1,24 @@
 {
-    "folk": [
-        "5c3GLXai8YOMid29ZEuR9y",
-        "5hW4L92KnC6dX9t7tYM4Ve",
-        "3JulrApLVT81sb2HkfwMks",
-        "4chuPfKtATDZvbRLExsTp2",
-        "74ASZWbe4lXaubB36ztrGX"
+    "blues rock": [
+        "3y1DgnVXqckGJrbwOKchdU",
+        "06nsZ3qSOYZ2hPVIMcr1IN"
     ],
-    "singer-songwriter": [
-        "5c3GLXai8YOMid29ZEuR9y",
-        "2CvCyf1gEVhI0mX6aFXmVI",
-        "5hW4L92KnC6dX9t7tYM4Ve",
-        "19HiWVd2g0XyJstBsbW2Qm",
-        "5Pa0BjjSDSiWuak0O1PbHL",
-        "25MkkfEousyfp2eyh38FUl",
-        "74ASZWbe4lXaubB36ztrGX",
-        "2caOYPej26UoQOyFnzXW3G"
+    "blues": [
+        "3y1DgnVXqckGJrbwOKchdU"
     ],
-    "italian singer-songwriter": [
-        "0ErDKYNv448COBCNdnqYIm",
-        "6jKqcDpxUSl4gbjgc97L22",
-        "4l0PmbNvFq3m5JaUuAPbcB",
-        "18cezosJ2J9c3XZ7uVmMf0",
-        "19HiWVd2g0XyJstBsbW2Qm",
-        "5tqh5HCdoXZ6JY1lwB8SuR",
-        "5Pa0BjjSDSiWuak0O1PbHL",
-        "25MkkfEousyfp2eyh38FUl",
-        "2caOYPej26UoQOyFnzXW3G",
-        "54dqxLAclwu0QSaTwCyCaF"
-    ],
-    "brazilian jazz": [
-        "3vVLhTD4Etza2AvvWJaNyW",
-        "1tP3R35TdPW8BMwmTPOoVZ"
-    ],
-    "bossa nova": [
-        "3vVLhTD4Etza2AvvWJaNyW",
-        "1tP3R35TdPW8BMwmTPOoVZ"
-    ],
-    "slowcore": [
-        "0wz0jO9anccPzH04N7FLBH"
-    ],
-    "dream pop": [
-        "0wz0jO9anccPzH04N7FLBH"
-    ],
-    "post-rock": [
-        "0wz0jO9anccPzH04N7FLBH"
-    ],
-    "classic rock": [
-        "36QJpDe2go2KgaRleHCDTp",
-        "08GQAI4eElDnROBrJRGE0X",
-        "3WrFJ7ztbogyGnTHbHJFl2"
-    ],
-    "rock": [
-        "36QJpDe2go2KgaRleHCDTp",
-        "6olE6TJLqED3rqDCT0FyPh"
-    ],
-    "hard rock": [
-        "36QJpDe2go2KgaRleHCDTp"
-    ],
-    "rock and roll": [
-        "36QJpDe2go2KgaRleHCDTp"
-    ],
-    "grunge": [
-        "6olE6TJLqED3rqDCT0FyPh"
-    ],
-    "samba": [
-        "2qLU3VUpp3uV2Oyf786FC3"
-    ],
-    "folk rock": [
-        "5hW4L92KnC6dX9t7tYM4Ve",
-        "3JulrApLVT81sb2HkfwMks",
-        "74ASZWbe4lXaubB36ztrGX"
-    ],
-    "spoken word": [
-        "69lEbRQRe29JdyLrewNAvD",
-        "0kEfub5RzlZOB2zGomqVSU",
-        "7DlD7rLG9MKuvXtTeACzkO"
-    ],
-    "indie": [
-        "5BvJzeQpmsdsFp4HGUYUEx",
-        "3Sz7ZnJQBIHsXLUSo0OQtM",
-        "4LG4Bs1Gadht7TCrMytQUO",
-        "1WQY0Xovzegy0pJiOuuyRP",
-        "1MBjY2JFotAGoTYDfO80cM"
-    ],
-    "baroque pop": [
-        "5BvJzeQpmsdsFp4HGUYUEx",
-        "4I2BJf80C0skQpp1sQmA0h"
-    ],
-    "anti-folk": [
-        "3vbKDsSS70ZX9D2OcvbZmS"
-    ],
-    "egg punk": [
-        "3zCsNaZ3eFQ6I8MjmHJuTk"
-    ],
-    "garage rock": [
-        "3zCsNaZ3eFQ6I8MjmHJuTk",
-        "23NIwARd4vPbxt3wwNnJ6k"
-    ],
-    "krautrock": [
-        "0dmPX6ovclgOy8WWJaFEUU",
-        "7MSUfLeTdDEoZiJPDSBXgi"
-    ],
-    "neue deutsche welle": [
-        "0dmPX6ovclgOy8WWJaFEUU",
-        "48dnHBivHwkMNSeKlNY6F4"
-    ],
-    "synthpop": [
-        "0dmPX6ovclgOy8WWJaFEUU"
-    ],
-    "electronic": [
-        "0dmPX6ovclgOy8WWJaFEUU"
-    ],
-    "new wave": [
-        "0dmPX6ovclgOy8WWJaFEUU",
-        "2x9SpqnPi8rlE9pjHBwmSC",
-        "432R46LaYsJZV2Gmc4jUV5"
-    ],
-    "electro": [
-        "0dmPX6ovclgOy8WWJaFEUU"
-    ],
-    "yacht rock": [
-        "08GQAI4eElDnROBrJRGE0X"
-    ],
-    "soft rock": [
-        "08GQAI4eElDnROBrJRGE0X"
-    ],
-    "indie rock": [
-        "23NIwARd4vPbxt3wwNnJ6k"
-    ],
-    "post-punk": [
-        "23NIwARd4vPbxt3wwNnJ6k",
-        "2x9SpqnPi8rlE9pjHBwmSC",
-        "7DlD7rLG9MKuvXtTeACzkO",
-        "432R46LaYsJZV2Gmc4jUV5"
-    ],
-    "jazz funk": [
-        "0kEfub5RzlZOB2zGomqVSU",
-        "6n6ot5JVa8YO9z82eNbvd8"
-    ],
-    "experimental hip hop": [
-        "5RADpgYLOuS2ZxDq7ggYYH"
-    ],
-    "experimental": [
-        "5RADpgYLOuS2ZxDq7ggYYH",
-        "6ra4GIOgCZQZMOaUECftGN",
-        "6j6rR9uFQ6yYMDcxmqPMhf"
-    ],
-    "punk": [
-        "5LfGQac0EIXyAN8aUwmNAQ",
-        "62sC6lUEWRjbFqXpMmOk4G",
-        "3RGLhK1IP9jnYFH4BRFJBS"
-    ],
-    "skate punk": [
-        "5LfGQac0EIXyAN8aUwmNAQ"
+    "classic blues": [
+        "3y1DgnVXqckGJrbwOKchdU"
     ],
     "ambient jazz": [
         "7FQiZr787umw7P5dO3zqld"
     ],
-    "roots rock": [
-        "06nsZ3qSOYZ2hPVIMcr1IN",
-        "74ASZWbe4lXaubB36ztrGX"
-    ],
-    "blues rock": [
-        "06nsZ3qSOYZ2hPVIMcr1IN",
-        "3y1DgnVXqckGJrbwOKchdU"
-    ],
-    "funk": [
-        "7pXu47GoqSYRajmBCjxdD6"
-    ],
-    "funk rock": [
-        "7pXu47GoqSYRajmBCjxdD6"
-    ],
-    "fado": [
-        "5fgtcrHICBqlrkHtSWWu0F"
-    ],
     "ambient": [
         "7MSUfLeTdDEoZiJPDSBXgi",
-        "1tcgfoMTT1szjUeaikxRjA",
-        "6j6rR9uFQ6yYMDcxmqPMhf"
+        "1tcgfoMTT1szjUeaikxRjA"
+    ],
+    "krautrock": [
+        "7MSUfLeTdDEoZiJPDSBXgi",
+        "0dmPX6ovclgOy8WWJaFEUU"
     ],
     "art rock": [
         "7MSUfLeTdDEoZiJPDSBXgi",
@@ -202,27 +43,88 @@
     "new rave": [
         "066X20Nz7iquqkkCW6Jxy6"
     ],
+    "italian singer-songwriter": [
+        "4l0PmbNvFq3m5JaUuAPbcB",
+        "0ErDKYNv448COBCNdnqYIm",
+        "25MkkfEousyfp2eyh38FUl",
+        "5Pa0BjjSDSiWuak0O1PbHL",
+        "7Ij7JYPkWzIf5OOuLwD87L",
+        "6jKqcDpxUSl4gbjgc97L22",
+        "5tqh5HCdoXZ6JY1lwB8SuR",
+        "2caOYPej26UoQOyFnzXW3G",
+        "54dqxLAclwu0QSaTwCyCaF",
+        "19HiWVd2g0XyJstBsbW2Qm"
+    ],
+    "folk rock": [
+        "3JulrApLVT81sb2HkfwMks",
+        "5hW4L92KnC6dX9t7tYM4Ve",
+        "74ASZWbe4lXaubB36ztrGX"
+    ],
+    "folk": [
+        "3JulrApLVT81sb2HkfwMks",
+        "4chuPfKtATDZvbRLExsTp2",
+        "5hW4L92KnC6dX9t7tYM4Ve",
+        "5c3GLXai8YOMid29ZEuR9y",
+        "74ASZWbe4lXaubB36ztrGX"
+    ],
+    "classic rock": [
+        "36QJpDe2go2KgaRleHCDTp",
+        "08GQAI4eElDnROBrJRGE0X",
+        "3WrFJ7ztbogyGnTHbHJFl2"
+    ],
+    "rock": [
+        "36QJpDe2go2KgaRleHCDTp",
+        "6olE6TJLqED3rqDCT0FyPh"
+    ],
+    "hard rock": [
+        "36QJpDe2go2KgaRleHCDTp"
+    ],
+    "rock and roll": [
+        "36QJpDe2go2KgaRleHCDTp"
+    ],
+    "funk": [
+        "7pXu47GoqSYRajmBCjxdD6"
+    ],
+    "funk rock": [
+        "7pXu47GoqSYRajmBCjxdD6"
+    ],
     "italo disco": [
         "1RoRpJGQ2bVPfzYGoUr4fe",
         "77J3V0V7sEOf5ifCDBSNaJ"
     ],
-    "japanese classical": [
-        "1tcgfoMTT1szjUeaikxRjA"
+    "singer-songwriter": [
+        "2CvCyf1gEVhI0mX6aFXmVI",
+        "25MkkfEousyfp2eyh38FUl",
+        "5Pa0BjjSDSiWuak0O1PbHL",
+        "5hW4L92KnC6dX9t7tYM4Ve",
+        "5c3GLXai8YOMid29ZEuR9y",
+        "2caOYPej26UoQOyFnzXW3G",
+        "74ASZWbe4lXaubB36ztrGX",
+        "19HiWVd2g0XyJstBsbW2Qm"
     ],
-    "gothic rock": [
+    "yacht rock": [
+        "08GQAI4eElDnROBrJRGE0X"
+    ],
+    "soft rock": [
+        "08GQAI4eElDnROBrJRGE0X"
+    ],
+    "neue deutsche welle": [
+        "0dmPX6ovclgOy8WWJaFEUU",
+        "48dnHBivHwkMNSeKlNY6F4"
+    ],
+    "synthpop": [
+        "0dmPX6ovclgOy8WWJaFEUU"
+    ],
+    "electronic": [
+        "0dmPX6ovclgOy8WWJaFEUU"
+    ],
+    "new wave": [
+        "0dmPX6ovclgOy8WWJaFEUU",
+        "2x9SpqnPi8rlE9pjHBwmSC",
         "432R46LaYsJZV2Gmc4jUV5"
     ],
-    "darkwave": [
-        "432R46LaYsJZV2Gmc4jUV5"
-    ],
-    "cold wave": [
-        "432R46LaYsJZV2Gmc4jUV5"
-    ],
-    "downtempo": [
-        "3OsRAKCvk37zwYcnzRf5XF"
-    ],
-    "trip hop": [
-        "3OsRAKCvk37zwYcnzRf5XF"
+    "electro": [
+        "0dmPX6ovclgOy8WWJaFEUU"
     ],
     "noise rock": [
         "1nGBerMI4y0SI6fZk97uYf",
@@ -231,11 +133,137 @@
     "riot grrrl": [
         "1nGBerMI4y0SI6fZk97uYf"
     ],
+    "arena rock": [
+        "1Um2jYfcrBnrDlqvW2KGw8"
+    ],
+    "brazilian jazz": [
+        "3vVLhTD4Etza2AvvWJaNyW",
+        "1tP3R35TdPW8BMwmTPOoVZ"
+    ],
+    "bossa nova": [
+        "3vVLhTD4Etza2AvvWJaNyW",
+        "1tP3R35TdPW8BMwmTPOoVZ"
+    ],
+    "post-punk": [
+        "7DlD7rLG9MKuvXtTeACzkO",
+        "23NIwARd4vPbxt3wwNnJ6k",
+        "2x9SpqnPi8rlE9pjHBwmSC",
+        "7Ij7JYPkWzIf5OOuLwD87L",
+        "432R46LaYsJZV2Gmc4jUV5"
+    ],
+    "spoken word": [
+        "7DlD7rLG9MKuvXtTeACzkO",
+        "69lEbRQRe29JdyLrewNAvD"
+    ],
+    "downtempo": [
+        "3OsRAKCvk37zwYcnzRf5XF"
+    ],
+    "trip hop": [
+        "3OsRAKCvk37zwYcnzRf5XF"
+    ],
+    "psychedelic rock": [
+        "3WrFJ7ztbogyGnTHbHJFl2",
+        "6ra4GIOgCZQZMOaUECftGN"
+    ],
+    "jazz pop": [
+        "2Kx7MNY7cI1ENniW7vT30N"
+    ],
+    "indie rock": [
+        "23NIwARd4vPbxt3wwNnJ6k"
+    ],
+    "garage rock": [
+        "23NIwARd4vPbxt3wwNnJ6k",
+        "3zCsNaZ3eFQ6I8MjmHJuTk"
+    ],
+    "punk": [
+        "3RGLhK1IP9jnYFH4BRFJBS",
+        "62sC6lUEWRjbFqXpMmOk4G"
+    ],
+    "anti-folk": [
+        "3vbKDsSS70ZX9D2OcvbZmS"
+    ],
+    "grunge": [
+        "6olE6TJLqED3rqDCT0FyPh"
+    ],
+    "gnawa": [
+        "2sf2owtFSCvz2MLfxmNdkb"
+    ],
+    "baroque pop": [
+        "4I2BJf80C0skQpp1sQmA0h",
+        "5BvJzeQpmsdsFp4HGUYUEx"
+    ],
+    "jangle pop": [
+        "7Ij7JYPkWzIf5OOuLwD87L"
+    ],
+    "darkwave": [
+        "7Ij7JYPkWzIf5OOuLwD87L",
+        "432R46LaYsJZV2Gmc4jUV5"
+    ],
+    "slowcore": [
+        "0wz0jO9anccPzH04N7FLBH"
+    ],
+    "dream pop": [
+        "0wz0jO9anccPzH04N7FLBH"
+    ],
+    "post-rock": [
+        "0wz0jO9anccPzH04N7FLBH"
+    ],
+    "progressive rock": [
+        "6ra4GIOgCZQZMOaUECftGN"
+    ],
+    "jazz fusion": [
+        "6ra4GIOgCZQZMOaUECftGN",
+        "6n6ot5JVa8YO9z82eNbvd8"
+    ],
+    "avant-garde": [
+        "6ra4GIOgCZQZMOaUECftGN"
+    ],
+    "experimental": [
+        "6ra4GIOgCZQZMOaUECftGN",
+        "5RADpgYLOuS2ZxDq7ggYYH"
+    ],
+    "german indie": [
+        "48dnHBivHwkMNSeKlNY6F4"
+    ],
+    "german indie pop": [
+        "48dnHBivHwkMNSeKlNY6F4"
+    ],
     "post-hardcore": [
         "62sC6lUEWRjbFqXpMmOk4G"
     ],
     "hardcore punk": [
         "62sC6lUEWRjbFqXpMmOk4G"
+    ],
+    "reggae": [
+        "2QsynagSdAqZj3U9HgDzjD"
+    ],
+    "roots reggae": [
+        "2QsynagSdAqZj3U9HgDzjD"
+    ],
+    "surf rock": [
+        "3GBPw9NK25X1Wt2OUvOwY3"
+    ],
+    "mpb": [
+        "1tP3R35TdPW8BMwmTPOoVZ"
+    ],
+    "japanese classical": [
+        "1tcgfoMTT1szjUeaikxRjA"
+    ],
+    "nu jazz": [
+        "6n6ot5JVa8YO9z82eNbvd8"
+    ],
+    "acid jazz": [
+        "6n6ot5JVa8YO9z82eNbvd8"
+    ],
+    "jazz funk": [
+        "6n6ot5JVa8YO9z82eNbvd8"
+    ],
+    "indie": [
+        "5BvJzeQpmsdsFp4HGUYUEx",
+        "1WQY0Xovzegy0pJiOuuyRP",
+        "4LG4Bs1Gadht7TCrMytQUO",
+        "3Sz7ZnJQBIHsXLUSo0OQtM",
+        "1MBjY2JFotAGoTYDfO80cM"
     ],
     "malay": [
         "2MAvGpxg9rHxN6qlNKgdan"
@@ -246,17 +274,17 @@
     "malay pop": [
         "2MAvGpxg9rHxN6qlNKgdan"
     ],
+    "egg punk": [
+        "3zCsNaZ3eFQ6I8MjmHJuTk"
+    ],
+    "alt country": [
+        "7naOvlP3zuvwVn7hiSeGwJ"
+    ],
     "japanese indie": [
         "4U7i0wRZh9IIHbjuECMyIq"
     ],
     "shibuya-kei": [
         "4U7i0wRZh9IIHbjuECMyIq"
-    ],
-    "alt country": [
-        "7naOvlP3zuvwVn7hiSeGwJ"
-    ],
-    "mpb": [
-        "1tP3R35TdPW8BMwmTPOoVZ"
     ],
     "rap rock": [
         "03r4iKL2g2442PT9n2UKsx"
@@ -270,60 +298,32 @@
     "hip hop": [
         "03r4iKL2g2442PT9n2UKsx"
     ],
-    "gnawa": [
-        "2sf2owtFSCvz2MLfxmNdkb"
+    "roots rock": [
+        "74ASZWbe4lXaubB36ztrGX",
+        "06nsZ3qSOYZ2hPVIMcr1IN"
     ],
-    "psychedelic rock": [
-        "3WrFJ7ztbogyGnTHbHJFl2",
-        "6ra4GIOgCZQZMOaUECftGN"
+    "samba": [
+        "2qLU3VUpp3uV2Oyf786FC3"
     ],
-    "german indie": [
-        "48dnHBivHwkMNSeKlNY6F4"
-    ],
-    "german indie pop": [
-        "48dnHBivHwkMNSeKlNY6F4"
-    ],
-    "lo-fi indie": [
-        "3Sz7ZnJQBIHsXLUSo0OQtM"
-    ],
-    "blues": [
-        "3y1DgnVXqckGJrbwOKchdU"
-    ],
-    "classic blues": [
-        "3y1DgnVXqckGJrbwOKchdU"
+    "fado": [
+        "5fgtcrHICBqlrkHtSWWu0F"
     ],
     "indie pop": [
         "4LG4Bs1Gadht7TCrMytQUO"
     ],
-    "progressive rock": [
-        "6ra4GIOgCZQZMOaUECftGN"
+    "lo-fi indie": [
+        "3Sz7ZnJQBIHsXLUSo0OQtM"
     ],
-    "jazz fusion": [
-        "6ra4GIOgCZQZMOaUECftGN",
-        "6n6ot5JVa8YO9z82eNbvd8"
-    ],
-    "avant-garde": [
-        "6ra4GIOgCZQZMOaUECftGN"
-    ],
-    "surf rock": [
-        "3GBPw9NK25X1Wt2OUvOwY3"
-    ],
-    "reggae": [
-        "2QsynagSdAqZj3U9HgDzjD"
-    ],
-    "roots reggae": [
-        "2QsynagSdAqZj3U9HgDzjD"
-    ],
-    "nu jazz": [
-        "6n6ot5JVa8YO9z82eNbvd8"
-    ],
-    "acid jazz": [
-        "6n6ot5JVa8YO9z82eNbvd8"
-    ],
-    "arena rock": [
-        "1Um2jYfcrBnrDlqvW2KGw8"
+    "experimental hip hop": [
+        "5RADpgYLOuS2ZxDq7ggYYH"
     ],
     "art pop": [
         "1OkYyMwTFtCIl6Jn664Xtx"
+    ],
+    "gothic rock": [
+        "432R46LaYsJZV2Gmc4jUV5"
+    ],
+    "cold wave": [
+        "432R46LaYsJZV2Gmc4jUV5"
     ]
 }
